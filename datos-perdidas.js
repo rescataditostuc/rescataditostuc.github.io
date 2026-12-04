@@ -61,6 +61,16 @@ const MASCOTAS_PERDIDAS = [
     estado: 'Se busca',
     foto: 'perdidos/stitch.png',
     telefono: '5493814448516'
+  },
+  {
+    nombre: 'Copito',
+    especie: 'gato',
+    zona: 'Pasaje Ramón Y Cajal',
+    fecha: '2026-12-03',
+    descripcion: 'Responde al nombre de Copas o Bebito.',
+    estado: 'Se busca',
+    foto: 'perdidos/copitogato.png',
+    telefono: '5493816301226'
   }
 ]
 
