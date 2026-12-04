@@ -43,16 +43,6 @@ const MASCOTAS_PERDIDAS = [
     telefono: '5493816337641'
   },
   {
-    nombre: 'Aika',
-    especie: 'gato',
-    zona: 'Pueyrredón y Américo Vespucio (Colón al 2000)',
-    fecha: '2026-10-13',
-    descripcion: 'Gata tricolor, ojos color miel, asustadiza.',
-    estado: 'Se busca',
-    foto: 'perdidos/alka.png',
-    telefono: '5493814639927'
-  },
-  {
     nombre: 'Stitch',
     especie: 'gato',
     zona: 'Uruguay y maipú',
@@ -81,6 +71,26 @@ const MASCOTAS_PERDIDAS = [
     estado: 'Se busca',
     foto: 'perdidos/pepo.png',
     telefono: '5493816695771'
+  },
+  {
+    nombre: 'Gatita',
+    especie: 'gato',
+    zona: 'Av. Colón y Lavalle',
+    fecha: '2026-12-02',
+    descripcion: 'Gata blanca en buenas condiciones.',
+    estado: 'Se busca',
+    foto: 'perdidos/gatita.png',
+    telefono: '5493815369132'
+  },
+  {
+    nombre: 'Aika',
+    especie: 'gato',
+    zona: 'Pueyrredón y Américo Vespucio (Colón al 2000)',
+    fecha: '2026-10-13',
+    descripcion: 'Gata tricolor, ojos color miel, asustadiza.',
+    estado: 'Se busca',
+    foto: 'perdidos/alka.png',
+    telefono: '5493814639927'
   }
 ]
 
