@@ -51,6 +51,16 @@ const MASCOTAS_PERDIDAS = [
     estado: 'Se busca',
     foto: 'perdidos/alka.png',
     telefono: '5493814639927'
+  },
+  {
+    nombre: 'Stitch',
+    especie: 'gato',
+    zona: 'Uruguay y maipú',
+    fecha: '2026-12-03',
+    descripcion: 'Gato negro con ojos amarillos y sin collar.',
+    estado: 'Se busca',
+    foto: 'perdidos/stitch.png',
+    telefono: '5493814448516'
   }
 ]
 
