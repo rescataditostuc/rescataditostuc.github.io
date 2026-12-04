@@ -56,7 +56,7 @@ const MASCOTAS_PERDIDAS = [
     nombre: 'Stitch',
     especie: 'gato',
     zona: 'Uruguay y maipú',
-    fecha: '2026-12-03',
+    fecha: '2026-12-02',
     descripcion: 'Gato negro con ojos amarillos y sin collar.',
     estado: 'Se busca',
     foto: 'perdidos/stitch.png',
