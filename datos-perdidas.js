@@ -71,6 +71,16 @@ const MASCOTAS_PERDIDAS = [
     estado: 'Se busca',
     foto: 'perdidos/copitogato.png',
     telefono: '5493816301226'
+  },
+  {
+    nombre: 'Pepo',
+    especie: 'perro',
+    zona: 'Diagonal y Pje. Balbín',
+    fecha: '2026-12-03',
+    descripcion: 'Perrito del municipio, viejito y con problemas de cadera.',
+    estado: 'Se busca',
+    foto: 'perdidos/pepo.png',
+    telefono: '5493816695771'
   }
 ]
 
