@@ -73,7 +73,7 @@ const ANIMALES = [
   {
     nombre: 'Sándalo',
     especie: 'gato',
-    edad: '45 días y 2 meses.',
+    edad: '2 meses.',
     estado: 'En adopción',
     etiquetas: ['Macho', 'Desparasitado'],
     historia: '',
@@ -83,7 +83,7 @@ const ANIMALES = [
   {
     nombre: 'Incienso',
     especie: 'gato',
-    edad: '45 días y 2 meses.',
+    edad: '2 meses.',
     estado: 'En adopción',
     etiquetas: ['Macho', 'Desparasitado'],
     historia: '',
@@ -93,7 +93,7 @@ const ANIMALES = [
   {
     nombre: 'Laurel',
     especie: 'gato',
-    edad: '45 días y 2 meses.',
+    edad: '2 meses.',
     estado: 'En adopción',
     etiquetas: ['Hembra', 'Desparasitada'],
     historia: '',
@@ -103,7 +103,7 @@ const ANIMALES = [
   {
     nombre: 'Palito Santo',
     especie: 'gato',
-    edad: '45 días y 2 meses.',
+    edad: '2 meses.',
     estado: 'En adopción',
     etiquetas: ['Macho', 'Desparasitado'],
     historia: '',
@@ -113,7 +113,7 @@ const ANIMALES = [
   {
     nombre: 'Mirra',
     especie: 'gato',
-    edad: '45 días y 2 meses.',
+    edad: '2 meses.',
     estado: 'En adopción',
     etiquetas: ['Hembra', 'Desparasitada'],
     historia: '',
