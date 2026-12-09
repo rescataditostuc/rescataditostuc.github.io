@@ -69,5 +69,55 @@ const ANIMALES = [
     historia: 'Es una gatita muy mimosa y buena.Tiene una dulzura especial y disfruta mucho de recibir cariño.',
     foto: 'rescatados/adopcion/querubina.jpeg',
     telefono: CELU_ROCIO
+  },
+  {
+    nombre: 'Sándalo',
+    especie: 'gato',
+    edad: '45 días y 2 meses.',
+    estado: 'En adopción',
+    etiquetas: ['Macho', 'Desparasitado'],
+    historia: '',
+    foto: 'rescatados/adopcion/sandalo.png',
+    telefono: CELU_ROCIO
+  },
+  {
+    nombre: 'Incienso',
+    especie: 'gato',
+    edad: '45 días y 2 meses.',
+    estado: 'En adopción',
+    etiquetas: ['Macho', 'Desparasitado'],
+    historia: '',
+    foto: 'rescatados/adopcion/incienso.png',
+    telefono: CELU_ROCIO
+  },
+  {
+    nombre: 'Laurel',
+    especie: 'gato',
+    edad: '45 días y 2 meses.',
+    estado: 'En adopción',
+    etiquetas: ['Hembra', 'Desparasitada'],
+    historia: '',
+    foto: 'rescatados/adopcion/laurel.png',
+    telefono: CELU_ROCIO
+  },
+  {
+    nombre: 'Palito Santo',
+    especie: 'gato',
+    edad: '45 días y 2 meses.',
+    estado: 'En adopción',
+    etiquetas: ['Macho', 'Desparasitado'],
+    historia: '',
+    foto: 'rescatados/adopcion/palito.png',
+    telefono: CELU_ROCIO
+  },
+  {
+    nombre: 'Mirra',
+    especie: 'gato',
+    edad: '45 días y 2 meses.',
+    estado: 'En adopción',
+    etiquetas: ['Hembra', 'Desparasitada'],
+    historia: '',
+    foto: 'rescatados/adopcion/mirra.png',
+    telefono: CELU_ROCIO
   }
 ];
