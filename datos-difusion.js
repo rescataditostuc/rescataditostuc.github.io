@@ -41,26 +41,6 @@ const DIFUSION = [
     telefono: '5493814429196'
   },
   {
-    nombre: 'Pipa',
-    especie: 'gato',
-    zona: 'San Miguel de Tucumán',
-    necesita: 'Adopción',
-    urgente: false,
-    historia: 'Gatita, un año aproximadamente, desparasitada y próxima a castrar. Es super buena y tranquila',
-    foto: 'hogar/adopcion/pipa.jpeg',
-    telefono: '5493816471513'
-  },
-  {
-    nombre: 'Mila',
-    especie: 'gato',
-    zona: 'San Miguel de Tucumán',
-    necesita: 'Adopción',
-    urgente: false,
-    historia: 'Gatita, aproximadamente un mes y medio. Come solita, es muy buena y dócil.',
-    foto: 'hogar/adopcion/mila.jpeg',
-    telefono: '5493816471513'
-  },
-  {
     nombre: 'Canelon',
     especie: 'perro',
     zona: 'San Miguel de Tucumán',
@@ -79,6 +59,26 @@ const DIFUSION = [
     historia: 'Perrito caniche fue abandonado hace rato, se colabora con los gastos.',
     foto: 'hogar/transito/caniche.png',
     telefono: '5493816716669'
+  },
+  {
+    nombre: '',
+    especie: 'gato',
+    zona: 'San Miguel de Tucumán',
+    necesita: 'Adopción',
+    urgente: false,
+    historia: 'Gattita en adopción responsable.',
+    foto: 'hogar/adopcion/gama.png',
+    telefono: '5493812507266'
+  },
+  {
+    nombre: '',
+    especie: 'gato',
+    zona: 'San Miguel de Tucumán',
+    necesita: 'Adopción',
+    urgente: false,
+    historia: 'Gattita en adopción responsable.',
+    foto: 'hogar/adopcion/gane.png',
+    telefono: '5493812507266'
   }
 
 ];
