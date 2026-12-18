@@ -91,14 +91,14 @@ const ANIMALES = [
     telefono: CELU_ROCIO
   },
   {
-    nombre: 'Laurel',
+    nombre: 'Misty',
     especie: 'gato',
-    edad: '2 meses.',
+    edad: '45 días.',
     estado: 'En adopción',
-    etiquetas: ['Hembra', 'Desparasitada'],
-    historia: '',
-    foto: 'rescatados/adopcion/laurel.png',
-    telefono: CELU_ROCIO
+    etiquetas: ['Hembra', 'Desparasitada', 'Mimosa', 'Sociable'],
+    historia: 'Es una gatita muy mimosa y sociable. Le gusta jugar y recibir cariño.',
+    foto: 'rescatados/adopcion/misty.png',
+    telefono: '5493816883531'
   },
   {
     nombre: 'Palito Santo',

@@ -16,7 +16,13 @@
    ===================================================================== */
 
 const ADOPTADOS = [
-    {
+  {
+    nombre: 'Laurel',
+    fecha: 'Diciembre 2026',
+    historia: '',
+    foto: 'rescatados/final/laurel.png',
+  },
+   {
     nombre: 'Ambra',
     fecha: 'Noviembre 2026',
     historia: 'Ambra tenía apenas 8 meses cuando se convirtió en mamá. La rescatamos en Lomas de Tafí, donde había tenido a sus bebés junto a un ladrillo y una maceta, en la puerta de una casa. Nos dijeron que era salvaje, pero fue una mamá tan buena que nos guió hasta sus pequeños para que pudiéramos rescatarlos a todos.',
