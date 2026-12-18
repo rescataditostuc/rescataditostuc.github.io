@@ -23,6 +23,16 @@
 
 const MASCOTAS_PERDIDAS = [
   {
+    nombre: 'Aaron',
+    especie: 'gato',
+    zona: 'Alem y Roca',
+    fecha: '2026-01-29',
+    descripcion: 'Gato macho de 6 años, castrado, color gris y con cortes pequeños en la oreja.',
+    estado: 'Se busca',
+    foto: 'perdidos/aaron.png',
+    telefono: '5493814753500'
+  },
+  {
     nombre: 'Preco',
     especie: 'gato',
     zona: 'LAMADRID 2913.',
